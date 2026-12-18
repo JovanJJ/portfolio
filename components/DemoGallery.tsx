@@ -8,13 +8,15 @@ import type { copy } from "../content/site";
 type DemoGalleryProps = {
   title: string;
   trigger: string;
+  sourceHref?: string;
+  sourceLabel?: string;
   requestDemo: string;
   requestDemoNote: string;
   labels: typeof copy.work.gallery;
   screenshots: typeof hvacScreenshots;
 };
 
-export function DemoGallery({ title, trigger, labels, requestDemo, requestDemoNote, screenshots }: DemoGalleryProps) {
+export function DemoGallery({ title, trigger, sourceHref, sourceLabel, labels, requestDemo, requestDemoNote, screenshots }: DemoGalleryProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const thumbnails = useRef<HTMLDivElement>(null);
   const [selected, setSelected] = useState(0);
@@ -42,22 +44,25 @@ export function DemoGallery({ title, trigger, labels, requestDemo, requestDemoNo
 
   return (
     <>
-      <button
-        type="button"
-        className="button"
-        aria-haspopup="dialog"
-        onClick={(event) => {
-          const modal = dialog.current;
-          if (!modal) return;
-          event.currentTarget.focus({ preventScroll: true });
-          // Reserve only the space used by a visible scrollbar before locking the page.
-          modal.toggleAttribute("data-gutter", window.innerWidth > document.documentElement.clientWidth);
-          modal.showModal();
-          select(0);
-        }}
-      >
-        {trigger}
-      </button>
+      <div className="flex flex-wrap gap-4">
+        <button
+          type="button"
+          className="button"
+          aria-haspopup="dialog"
+          onClick={(event) => {
+            const modal = dialog.current;
+            if (!modal) return;
+            event.currentTarget.focus({ preventScroll: true });
+            // Reserve only the space used by a visible scrollbar before locking the page.
+            modal.toggleAttribute("data-gutter", window.innerWidth > document.documentElement.clientWidth);
+            modal.showModal();
+            select(0);
+          }}
+        >
+          {trigger}
+        </button>
+        {sourceHref && sourceLabel && <a className="button" href={sourceHref} target="_blank" rel="noopener noreferrer">{sourceLabel}</a>}
+      </div>
       <dialog
         ref={dialog}
         aria-label={title}

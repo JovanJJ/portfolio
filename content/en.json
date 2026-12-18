@@ -59,7 +59,7 @@
     },
     "live": "View demo",
     "link": "Link",
-    "source": "View code",
+    "source": "Git repo",
     "learning": "What I practiced",
     "moravaGallery": {
       "close": "Close demo",
@@ -107,7 +107,7 @@
     },
     {
       "id": "velika-morava",
-      "title": "Morava Online",
+      "title": "Morava Fashion",
       "subtitle": "A custom WooCommerce store for fishing apparel",
       "type": "E-commerce project",
       "summary": "I built a custom WordPress theme for a fishing apparel store. I manage the catalog in WooCommerce, write product descriptions, and prepare AI-assisted artwork and product photos for each shirt color.",

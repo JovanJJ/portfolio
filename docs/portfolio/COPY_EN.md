@@ -75,7 +75,7 @@ I build web applications using the MERN and LAMP stacks, with experience in Next
     },
     "live": "View demo",
     "link": "Link",
-    "source": "View code",
+    "source": "Git repo",
     "learning": "What I practiced",
     "moravaGallery": {
       "close": "Close demo",
@@ -281,5 +281,5 @@ I build web applications using the MERN and LAMP stacks, with experience in Next
 
 - Uvek prikaži naslov, podnaslov, vrstu projekta, sažetak i ključne tehnologije. Rečenicu o učenju prikaži uz ostale detalje samo kada postoji.
 - HVAC SaaS je radni naziv. Velika Morava Online je tačan naziv prodavnice. Single Product Website ostaje pod nazivom iz priloga dok vlasnik ne potvrdi drugu javnu oznaku.
-- Kada se nađe potvrđeni link, za javni demo koristi `View demo`. Za zasebni repozitorijum koristi `View code`. Profil nije zamena za link do konkretnog repozitorijuma.
+- Kada se nađe potvrđeni link, za javni demo koristi `View demo`. Za zasebni repozitorijum koristi `Git repo`. Profil nije zamena za link do konkretnog repozitorijuma.
 - Za dostupnost, plate, godine rada sa svakim alatom i poslovne rezultate nema dodatnih javnih tvrdnji. Opis engleskog je procena vlasnika, bez tvrdnje o sertifikatu.

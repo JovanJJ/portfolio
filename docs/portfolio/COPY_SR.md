@@ -73,7 +73,7 @@ Pravim web aplikacije u Reactu i Next.js-u. Održavam WooCommerce prodavnice, od
     },
     "live": "Otvori demo",
     "link": "Link",
-    "source": "Pogledaj kod",
+    "source": "Git repo",
     "learning": "Šta sam vežbao",
     "moravaGallery": {
       "close": "Zatvori prikaz",

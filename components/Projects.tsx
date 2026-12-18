@@ -34,6 +34,8 @@ export function Projects() {
                     <DemoGallery
                       title={project.title}
                       trigger={work.live}
+                      sourceHref={links?.source}
+                      sourceLabel={work.source}
                       labels={work.gallery}
                       requestDemo={work.requestDemo}
                       requestDemoNote={work.requestDemoNote}
@@ -44,16 +46,18 @@ export function Projects() {
                     <DemoGallery
                       title={project.title}
                       trigger={work.live}
+                      sourceHref={links?.source}
+                      sourceLabel={work.source}
                       labels={work.moravaGallery}
                       requestDemo={work.requestDemo}
                       requestDemoNote={work.requestDemoNote}
                       screenshots={moravaScreenshots}
                     />
                   )}
-                  {(links?.demo || links?.source) && (
+                  {(links?.demo || (links?.source && !featured)) && (
                     <div className="flex flex-wrap gap-4">
                       {links.demo && <a className="button" href={links.demo} target="_blank" rel="noopener noreferrer">{featured ? work.live : work.link}</a>}
-                      {links.source && <a href={links.source}>{work.source}</a>}
+                      {links.source && !featured && <a className="button" href={links.source} target="_blank" rel="noopener noreferrer">{work.source}</a>}
                     </div>
                   )}
                 </div>

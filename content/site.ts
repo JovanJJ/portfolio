@@ -15,6 +15,8 @@ export const site: {
   publicEmail: "jovanovicjovan796@gmail.com",
   url: null,
   projects: {
+    "hvac-saas": { source: "https://github.com/JovanJJ/hvac-saas" },
+    "velika-morava": { source: "https://github.com/JovanJJ/morava-fashion" },
     "local-restaurant": { demo: "https://local-restaurant-brown.vercel.app/en" },
     "single-product": { demo: "https://jj-store-hoodie.vercel.app/" },
     "soundproof-creations": { demo: "https://soundproof-decoration.vercel.app/" },
